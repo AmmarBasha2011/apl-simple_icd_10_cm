@@ -1,20 +1,20 @@
 {
-  "name": "simple_icd_10_cm",
-  "package": "simple_icd_10_cm",
-  "version": "1.0.0",
-  "title": "مكتبة simple_icd_10_cm — مكتبة simple_icd_10_cm للغة APL للغة APL",
-  "description": "مكتبة simple_icd_10_cm للغة APL. كلمات عربية للغة APL تلف حزمة simple_icd_10_cm.",
-  "entry": "simple_icd_10_cm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "simple_icd_10_cm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "simple_icd_10_cm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-simple_icd_10_cm"
+ "name": "simple_icd_10_cm",
+ "package": "simple_icd_10_cm",
+ "version": "1.0.0",
+ "title": "مكتبة simple_icd_10_cm للغة APL",
+ "description": "مكتبة simple_icd_10_cm للغة APL. كلمات عربية للغة APL تلف حزمة simple_icd_10_cm.",
+ "entry": "simple_icd_10_cm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "simple_icd_10_cm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "simple_icd_10_cm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-simple_icd_10_cm"
 }
