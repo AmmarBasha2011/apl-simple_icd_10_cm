@@ -3,7 +3,7 @@
  "package": "simple_icd_10_cm",
  "version": "1.0.0",
  "title": "مكتبة simple_icd_10_cm للغة APL",
- "description": "مكتبة simple_icd_10_cm للغة APL. كلمات عربية للغة APL تلف حزمة simple_icd_10_cm.",
+ "description": "التعامل مع أكواد التشخيص الطبي بأسماء عربية: البحث والتصنيف.",
  "entry": "simple_icd_10_cm_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
