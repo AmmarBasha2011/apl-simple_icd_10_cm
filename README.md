@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة simple_icd_10_cm للغة APL
 
 مكتبة simple_icd_10_cm للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `simple_icd_10_cm`.
